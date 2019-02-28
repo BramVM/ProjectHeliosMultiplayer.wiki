@@ -1,6 +1,6 @@
 Prepares and starts a game loop.
 * creates a gameState
-* creates an inputInterface
+* creates an [inputInterface](https://github.com/BramVM/ProjectHeliosMultiplayer/wiki/InputInterface)
 * creates a canvasDrawer
 * creates a websocket connection
 * adds listeners to the websocket connection
@@ -8,8 +8,8 @@ Prepares and starts a game loop.
 # Methods
 ## start
 Starts the game client, (prepares and start the game loop).
-* Adds the inputInterface events and set the event handlers to update the active player in the gameState.
-* Starts the game loop.
+* Adds the [inputInterface](https://github.com/BramVM/ProjectHeliosMultiplayer/wiki/InputInterface) events and set the event handlers to update the active player in the gameState.
+* Starts the update loop.
 
 ## initGameCanvas
 Used to pass the canvas element to the canvasDrawer
@@ -17,3 +17,7 @@ Used to pass the canvas element to the canvasDrawer
 **canvas:**
 Should hold an html canvas element to render the game in, for example:
 `gameClient.initGameCanvas(document.createElement('canvas'))`
+
+## updateLoop
+* calls the gameState update function
+* renders the game with canvasDrawer
