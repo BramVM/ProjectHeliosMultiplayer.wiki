@@ -14,6 +14,6 @@ Starts the game client, (prepares and start the game loop).
 ## initGameCanvas
 Used to pass the canvas element to the canvasDrawer
 ### Arguments
-**canvas**
-Should hold an html canvas element to render the game in. 
+**canvas:**
+Should hold an html canvas element to render the game in, for example:
 `gameClient.initGameCanvas(document.createElement('canvas'))`
