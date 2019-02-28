@@ -1,2 +1,3 @@
-# Methodes
-##
+# Methods
+## start
+## initGameCanvas
