@@ -18,3 +18,6 @@ generates and adds a new player to the "players" property
 ### Arguments
 **id:** The player id for the new player
 ## update
+updates the gameState based on time past apply physics on movable objects
+### Arguments
+**dt:** The time that has passed since previous update
