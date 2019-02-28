@@ -1,5 +1,5 @@
 Prepares and starts a game loop.
-* creates a gameState
+* creates a [gameState](https://github.com/BramVM/ProjectHeliosMultiplayer/wiki/GameState)
 * creates an [inputInterface](https://github.com/BramVM/ProjectHeliosMultiplayer/wiki/InputInterface)
 * creates a canvasDrawer
 * creates a websocket connection
